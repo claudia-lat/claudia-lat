@@ -1,15 +1,11 @@
 ### Hi there, I am Claudia 👋
 
-🔎 Researcher at the [Artificial and Mechanical Intelligence (AMI)](https://ami.iit.it/)
+🔎 Head of People and Culture at [Generative Bionics](https://gbionics.ai)
 
-📍 Istituto Italiano di Tecnologia, Genoa, Italy
+📍 Generative Bionics, Genoa, Italy
 
 🍅 Spare-time blogger at [Pomodori al Sole](https://www.pomodorialsole.com/)
 
-### My interests are:
-- human modelling and biomechanics
-- human-robot physical collaboration algorithms development
-- cooking, reading and photography
 
 ### How to reach me 📫 :
 - website: https://claudia-lat.github.io/
