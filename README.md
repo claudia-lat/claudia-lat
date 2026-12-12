@@ -8,7 +8,6 @@
 
 
 ### How to reach me 📫 :
-- website: https://claudia-lat.github.io/
 - CV: https://claudia-lat.github.io/cv_en_CL.pdf
 
 <!--
