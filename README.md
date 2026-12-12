@@ -1,6 +1,6 @@
 ### Hi there, I am Claudia 👋
 
-🔎 Head of People and Culture at [Generative Bionics](https://gbionics.ai), [CV](https://github.com/claudia-lat/claudia-lat.github.io/blob/main/CV-CL-EN-122026.pdf)
+🔎 Head of People and Culture at [Generative Bionics](https://gbionics.ai), my [CV](https://github.com/claudia-lat/claudia-lat.github.io/blob/main/CV-CL-EN-122026.pdf)
 
 📍 Generative Bionics, Genoa, Italy
 
